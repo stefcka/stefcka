@@ -4,10 +4,13 @@
 email: stefanielvovsky@gmail.com
 </h2> 
   
-<h2>Check Out These Tech Projects:</h2>
-- [Self Defense Simulation Training] (https://github.com/stefcka/Self-Defense-Training-Simulation)
-- [Azure SOC Lab](https://github.com/stefcka/Azure-SOC-Lab)
-- [AI Defense Lab Hackathon](https://github.com/stefcka/AntiNoise_Tool)
-- [Discord Summarizer](https://github.com/stefcka/DiscordSummarizer)
-<h2>Certificates</h2>
-- [AZ900 Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/StefanieLvovsky-3505/42DA9361445FEAFC?sharingId=CD6BD05968DACF81)
+## Check Out These Tech Projects
+
+- **[Self-Defense Training Simulation](https://github.com/stefcka/Self-Defense-Training-Simulation)** — Cross-platform Meta Quest VR simulation built in Unity & C#
+- **[Azure SOC Lab](https://github.com/stefcka/Azure-SOC-Lab)** — Cloud honeypot environment & threat hunting with Microsoft Sentinel and KQL
+- **[AI Defense Lab Hackathon (AntiNoise)](https://github.com/stefcka/AntiNoise_Tool)** — Python cloud & endpoint threat investigation tool with local LLM triage (3rd Place, Seattle Data & AI Security Hackathon)
+- **[Discord Summarizer](https://github.com/stefcka/DiscordSummarizer)** — Automated team scheduling & channel workflow bot
+
+## Certificates
+
+- **[AZ-900: Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/StefanieLvovsky-3505/42DA9361445FEAFC?sharingId=CD6BD05968DACF81)**
