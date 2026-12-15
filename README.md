@@ -5,7 +5,7 @@ email: stefanielvovsky@gmail.com
 </h2> 
   
 <h2>Check Out These Tech Projects:</h2>
-
+- [Self Defense Simulation Training] (https://github.com/stefcka/Self-Defense-Training-Simulation)
 - [Azure SOC Lab](https://github.com/stefcka/Azure-SOC-Lab)
 - [AI Defense Lab Hackathon](https://github.com/stefcka/AntiNoise_Tool)
 - [Discord Summarizer](https://github.com/stefcka/DiscordSummarizer)
