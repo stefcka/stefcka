@@ -1,5 +1,11 @@
 <h1>Hi, I'm Stefanie!🔐
-<h2>Currently completing my bachelors in Computer Science and Software Engineering. I have extensive experience working in startups, tech-projects and in fast-paced environments. I enjoy learning about new tech endeavors and have been exploring the world of cybersecurity. Recently completed my fundamentals on Azure, currently preparing for my CompTIA Security+ exam and completed a AI Defense Hackathon.</h2> 
+<h2>Currently completing my bachelors in Computer Science and Software Engineering at the University of Washington!
+
+Experience working in startups, fast-paced tech projects and environments. I enjoy building products, securing systems and experimenting with new technologies.
+
+Raised in a multicultural environment, I’m bilingual and excel in diverse team settings :)
+
+email: stefanielvovsky@gmail.com</h2> 
   
 <h2>Check Out These Cybersecurity/Tech Projects:</h2>
 
