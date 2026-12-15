@@ -4,7 +4,7 @@
 email: stefanielvovsky@gmail.com
 </h2> 
   
-<h2>Check Out These Cybersecurity/Tech Projects:</h2>
+<h2>Check Out These Tech Projects:</h2>
 
 - [Azure SOC Lab](https://github.com/stefcka/Azure-SOC-Lab)
 - [AI Defense Lab Hackathon](https://github.com/stefcka/AntiNoise_Tool)
